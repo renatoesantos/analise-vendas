@@ -1,0 +1,101 @@
+ID,Produto,Categoria,Preço,Quantidade,Data,Cliente
+1,Livro Design,Livros,100.0,,2024-01-15,Bruno
+2,Camiseta,Roupas,49.9,3.0,2024-03-10,Daniel
+3,Smartphone,Eletrônicos,2500.0,5.0,2024-01-14,Ana
+4,Mouse,Eletrônicos,120.0,4.0,2024-01-10,Ana
+5,Calça,Roupas,129.9,3.0,2024-03-01,Daniel
+6,Mouse,Eletrônicos,120.0,,2024-03-02,Camila
+7,Notebook,Eletrônicos,3500.0,1.0,2024-02-20,Marina
+8,Camiseta,Roupas,49.9,5.0,2024-01-29,Carla
+9,Leite,Alimentos,6.0,4.0,2024-01-28,Daniel
+10,Calça,Roupas,129.9,,2024-03-26,Carla
+11,Mouse,Eletrônicos,120.0,3.0,2024-01-26,Camila
+12,Leite,Alimentos,6.0,4.0,2024-03-06,Ana
+13,Headset,Eletrônicos,350.0,,2024-01-14,Camila
+14,Camiseta,Roupas,49.9,,2024-02-16,Daniel
+15,Calça,Roupas,129.9,5.0,2024-03-25,Ana
+16,Livro Design,Livros,100.0,,2024-03-23,Camila
+17,Calça,Roupas,129.9,4.0,2024-03-29,Bruno
+18,Calça,Roupas,129.9,100.0,2024-02-26,Carla
+19,Smartphone,Eletrônicos,2500.0,4.0,2024-01-14,Carla
+20,Livro UX,Livros,,100.0,2024-01-18,Marina
+21,Calça,Roupas,129.9,3.0,2024-01-09,Ana
+22,Arroz,Alimentos,20.0,1.0,2024-01-31,Marina
+23,Feijão,Alimentos,15.0,4.0,2024-01-09,Carla
+24,Arroz,Alimentos,20.0,2.0,2024-02-13,Marina
+25,Camiseta,Roupas,49.9,,2024-01-09,Daniel
+26,Livro UX,Livros,95.0,,2024-01-05,Daniel
+27,Calça,Roupas,129.9,5.0,2024-02-12,Bruno
+28,Arroz,Alimentos,20.0,4.0,2024-01-30,Ana
+29,Mouse,Eletrônicos,120.0,1.0,2024-03-17,Daniel
+30,Smartphone,Eletrônicos,2500.0,4.0,2024-01-13,Bruno
+31,Smartphone,Eletrônicos,2500.0,2.0,2024-01-19,Daniel
+32,Leite,Alimentos,6.0,4.0,2024-01-14,Marina
+33,Mouse,Eletrônicos,120.0,2.0,2024-01-07,Ana
+34,Feijão,Alimentos,15.0,1.0,2024-03-23,Carla
+35,Smartphone,Eletrônicos,2500.0,3.0,2024-02-18,Bruno
+36,Mouse,Eletrônicos,120.0,4.0,2024-01-18,Bruno
+37,Mouse,Eletrônicos,120.0,4.0,2024-03-25,Camila
+38,Livro UX,Livros,95.0,1.0,2024-02-17,Carla
+39,Livro Python,Livros,80.0,3.0,2024-01-18,Carla
+40,Arroz,Alimentos,20.0,1.0,2024-01-27,Marina
+41,Calça,Roupas,129.9,,2024-01-12,Carla
+42,Calça,Roupas,129.9,4.0,2024-01-30,Daniel
+43,Feijão,Alimentos,15.0,4.0,2024-02-24,Ana
+44,Smartphone,Eletrônicos,2500.0,1.0,2024-01-21,Daniel
+45,Mouse,Eletrônicos,120.0,,2024-01-10,Camila
+46,Calça,Roupas,129.9,1.0,2024-01-24,Bruno
+47,Feijão,Alimentos,15.0,4.0,2024-01-06,Bruno
+48,Headset,Eletrônicos,350.0,,2024-03-30,Ana
+49,Leite,Alimentos,6.0,3.0,2024-03-29,Ana
+50,Camiseta,Roupas,49.9,5.0,2024-02-08,Camila
+51,Livro Python,Livros,80.0,,2024-01-15,Carla
+52,Feijão,Alimentos,15.0,5.0,2024-03-07,Camila
+53,Headset,Eletrônicos,350.0,1.0,2024-02-10,Ana
+54,Smartphone,Eletrônicos,2500.0,5.0,2024-03-28,Carla
+55,Calça,Roupas,129.9,,2024-02-03,Daniel
+56,Feijão,Alimentos,15.0,1.0,2024-01-27,Camila
+57,Livro Design,Livros,100.0,3.0,2024-01-12,Camila
+58,Livro UX,Livros,95.0,3.0,2024-02-17,Daniel
+59,Notebook,Eletrônicos,3500.0,,2024-02-12,Daniel
+60,Calça,Roupas,129.9,,2024-03-31,Carla
+61,Feijão,Alimentos,15.0,2.0,2024-02-24,Camila
+62,Smartphone,Eletrônicos,2500.0,4.0,2024-02-05,Carla
+63,Calça,Roupas,129.9,2.0,2024-01-11,Camila
+64,Smartphone,Eletrônicos,2500.0,3.0,2024-02-23,Carla
+65,Arroz,Alimentos,20.0,2.0,2024-01-19,Daniel
+66,Livro Design,Livros,100.0,1.0,2024-02-22,Bruno
+67,Feijão,Alimentos,15.0,4.0,2024-01-17,Daniel
+68,Camiseta,Roupas,49.9,1.0,2024-02-02,Daniel
+69,Leite,Alimentos,6.0,4.0,2024-02-08,Ana
+70,Headset,Eletrônicos,350.0,2.0,2024-03-03,Camila
+71,Mouse,Eletrônicos,120.0,5.0,2024-02-15,Marina
+72,Camiseta,Roupas,49.9,1.0,2024-01-15,Daniel
+73,Camiseta,Roupas,49.9,,2024-02-19,Ana
+74,Calça,Roupas,129.9,,2024-02-03,Bruno
+75,Smartphone,Eletrônicos,2500.0,,2024-03-05,Carla
+76,Mouse,Eletrônicos,120.0,100.0,2024-03-13,Marina
+77,Calça,Roupas,129.9,,2024-01-25,Camila
+78,Livro Design,Livros,100.0,,2024-03-11,Ana
+79,Livro Python,Livros,,,2024-01-10,Camila
+80,Headset,Eletrônicos,350.0,3.0,2024-02-21,Carla
+81,Livro UX,Livros,95.0,3.0,2024-03-08,Marina
+82,Smartphone,Eletrônicos,2500.0,,2024-01-01,Bruno
+83,Leite,Alimentos,6.0,,2024-01-06,Camila
+84,Livro Design,Livros,100.0,5.0,2024-03-21,Ana
+85,Notebook,Eletrônicos,3500.0,2.0,2024-02-13,Camila
+86,Smartphone,Eletrônicos,2500.0,4.0,2024-03-28,Bruno
+87,Livro Python,Livros,80.0,5.0,2024-02-25,Ana
+88,Feijão,Alimentos,15.0,,2024-03-06,Daniel
+89,Mouse,Eletrônicos,120.0,4.0,2024-03-27,Carla
+90,Camiseta,Roupas,,4.0,2024-03-09,Ana
+91,Feijão,Alimentos,15.0,2.0,2024-03-28,Marina
+92,Mouse,Eletrônicos,120.0,3.0,2024-03-23,Camila
+93,Mouse,Eletrônicos,120.0,,2024-03-11,Marina
+94,Feijão,Alimentos,15.0,,2024-01-30,Ana
+95,Feijão,Alimentos,15.0,3.0,2024-02-01,Daniel
+96,Feijão,Alimentos,15.0,2.0,2024-03-13,Daniel
+97,Arroz,Alimentos,20.0,,2024-03-28,Carla
+98,Headset,Eletrônicos,350.0,1.0,2024-01-23,Bruno
+99,Smartphone,Eletrônicos,2500.0,5.0,2024-01-17,Bruno
+100,Headset,Eletrônicos,350.0,,2024-01-27,Marina
